@@ -1,0 +1,76 @@
+{
+  "type": "datasource",
+  "metadata": {},
+  "schema": {
+    "docs": "https://foxapis.com/docs",
+    "friendlyName": "FoxAPIs",
+    "type": "API",
+    "description": "Find a work email and list SEC Form D raises",
+    "features": {
+      "connection": true
+    },
+    "datasource": {
+      "apiKey": {
+        "type": "password",
+        "required": true
+      }
+    },
+    "query": {
+      "findEmail": {
+        "displayName": "Find a work email",
+        "type": "fields",
+        "readable": true,
+        "fields": {
+          "website": {
+            "display": "Company website or domain, for example example.com",
+            "type": "string",
+            "required": true
+          },
+          "name": {
+            "display": "Full name of the person (optional)",
+            "type": "string",
+            "required": false
+          }
+        }
+      },
+      "formDRaises": {
+        "displayName": "List Form D raises",
+        "type": "fields",
+        "readable": true,
+        "fields": {
+          "state": {
+            "display": "Two-letter US state code",
+            "type": "string",
+            "required": false
+          },
+          "industry": {
+            "display": "Industry group text",
+            "type": "string",
+            "required": false
+          },
+          "amountMin": {
+            "display": "Smallest offering amount in US dollars",
+            "type": "number",
+            "required": false
+          },
+          "dateFrom": {
+            "display": "Filed on or after (YYYY-MM-DD)",
+            "type": "string",
+            "required": false
+          },
+          "dateTo": {
+            "display": "Filed on or before (YYYY-MM-DD)",
+            "type": "string",
+            "required": false
+          },
+          "limit": {
+            "display": "Most records to return; each returned record is charged",
+            "type": "number",
+            "required": false,
+            "default": 10
+          }
+        }
+      }
+    }
+  }
+}
