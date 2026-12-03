@@ -1,6 +1,6 @@
 # budibase-plugin-foxapis
 
-Budibase datasource for [FoxAPIs](https://foxapis.com/docs). Two queries:
+Budibase datasource for [FoxAPIs](https://foxapis.com/docs?ref=gh-budibase). Two queries:
 
 | Query | What it does |
 | --- | --- |
@@ -11,9 +11,9 @@ Budibase datasource for [FoxAPIs](https://foxapis.com/docs). Two queries:
 
 1. Download `budibase-plugin-foxapis-<version>.tar.gz` from the [latest release](https://github.com/OsakaSaul/budibase-plugin-foxapis/releases/latest).
 2. In Budibase, open Plugins, upload the file, then add a datasource named FoxAPIs.
-3. Paste your FoxAPIs key in the datasource settings. A key with free starting credits: https://foxapis.com/trial
+3. Paste your FoxAPIs key in the datasource settings. A key with free starting credits: https://foxapis.com/trial?ref=gh-budibase
 
-Each query spends credits from the account of the key; prices are at https://foxapis.com/pricing. The key stays in your Budibase datasource settings.
+Each query spends credits from the account of the key; prices are at https://foxapis.com/pricing?ref=gh-budibase. The key stays in your Budibase datasource settings.
 
 ## Build and test
 
