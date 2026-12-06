@@ -26,3 +26,7 @@ npm run build
 `npm run build` validates `schema.json` and writes the bundle to `dist/`.
 
 MIT licence.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
